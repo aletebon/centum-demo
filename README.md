@@ -1,6 +1,6 @@
 # Centum · Free demo
 
-Centum is a modular synthesizer inspired by the EMS Synthi 100: two 60 × 60 pin matrices, twelve oscillators, eight filters, spring reverbs, ring modulators, the Sequencer 256, MPE and 250 presets.
+Centum is a modular synthesizer inspired by the EMS Synthi 100: two 60 × 60 pin matrices, twelve oscillators, eight filters, spring reverbs, ring modulators, the Sequencer 256, MPE and 270 presets.
 
 This repository only hosts the **free demo**. Download it from [Releases](https://github.com/aletebon/centum-demo/releases/latest), or from the official page: **https://aletebon.com/centum/**
 
